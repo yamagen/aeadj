@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026.12.14",
+    "date-history": [20261214],
+    "day": "Mon",
+    "number": 978,
+    "index": "shinkennaomomochide",
+    "title": "With a serious expression",
+    "expression-ja": "(真剣:しんけん)な(面持:おもも)ちで",
+    "roman-ja": "Shinken na omomochi de",
+    "expression-en": "With a serious expression",
+    "variants-ja": ["(真剣:しんけん)な(面持:おもも)ちで", "(真剣:しんけん)な(顔:かお)で", "(真剣:しんけん)な(顔:かお)つきで", "(神妙:しんみょう)な(面持:おもも)ちで"],
+    "variants-en": ["With a serious expression", "With a serious look on one's face", "With an earnest expression", "With a solemn expression"],
+    "intent-ja": ["表情の描写", "心理状態の描写", "態度の描写"],
+    "intent-en": ["describing a facial expression", "describing a mental state", "describing an attitude"],
+    "tags-ja": ["表情", "真剣さ", "心理状態", "人物描写"],
+    "tags-en": ["facial expression", "seriousness", "mental state", "personal description"],
+    "adjusted-expression-ja": "(真剣:しんけん)な(面持:おもも)ちでこっちを(見:み)るんだよ",
+    "adjusted-expression-en": "He looked at me with a serious expression",
+    "img-sub": "",
+    "example-ja": "A「それで、どうしたの？」 B「それがさ、(真剣:しんけん)な(面持:おもも)ちでこっちを(見:み)るんだよ」",
+    "example-en": "A: And then what happened? B: Well, he looked at me with a serious expression",
+    "notes-ja": "いつもニコニコしている友人が、真剣な面持ちで「ちょっと相談があるんだけど」と言ってきたら、何かあったのかなと思いますよね。話の内容をまだ聞いていないのに、相手の表情だけで、これから始まる話がいつもとは違うことが伝わってきます。例文のBの話を聞いたAも「えっ、何かあったの？」と、話の続きを聞きたくなるでしょう。",
+    "notes-en": "Imagine a friend who is usually cheerful approaching you with a serious expression and saying, 'Can I talk to you about something?' Even before hearing what your friend has to say, you can tell from their expression alone that this is not going to be an ordinary conversation. In the example, A might also want to hear what happened next and ask, 'Oh, was something wrong?'"
+  },
+  {
     "date": "2026.12.13",
     "date-history": [20261213],
     "day": "Sun",
@@ -20,8 +44,8 @@
     "img-sub": "Two different-sized portions of food are in front of A and Ken. Ken has chosen the smaller one.",
     "example-ja": "A「ねぇ、(ケン:けん)ちゃん、どっち、(食:た)べる？」 B「ぼく、(小:ちい)さい(方:ほう)」 A「え、そっちでいいの？おなか、すぐへっちゃうよ」 B「うん、こっちがいいの」",
     "example-en": "A: Hey, Ken, which one do you want? B: I'll have the smaller one. A: Huh, you're okay with that one? You'll get hungry again soon. B: Yeah, I want this one.",
-    "notes-en": "Two different-sized portions of food are in front of A and Ken. A expects Ken to choose the larger one, but Ken chooses the smaller one. A is surprised because A thinks the smaller portion will not be enough for him, and asks, \"Socchi de ii no?\" Ken, however, prefers the smaller one and replies, \"Kocchi ga ii no.\"",
-    "notes-ja": "大きさの違う二つの食べ物がAとケンちゃんの前にある。Aはケンちゃんが大きい方を選ぶと思っていたが、ケンちゃんは小さい方を選ぶ。Aは「それでは足りず、すぐおなかが減るのでは」と思い、意外に感じて「そっちでいいの？」と聞く。しかし、ケンちゃん自身は小さい方がよく、「こっちがいいの」と答える。"
+    "notes-en": "Two different-sized portions of food are in front of A and Ken. A expects Ken to choose the larger one because A thinks the smaller portion may not be enough and Ken will soon get hungry. Ken, however, chooses the smaller one. A is surprised and asks, \"Socchi de ii no?\" Here, \"de ii\" asks whether that choice is good enough or acceptable. Ken does not merely accept the smaller one; it is the one he prefers, so he replies, \"Kocchi ga ii no.\" Here, \"ga ii\" expresses his preference: this is the one he wants. The contrast between \"socchi\" and \"kocchi\" is also important. A refers to Ken's choice as \"socchi,\" while Ken refers to the same object as \"kocchi.\" The physical distance between the two people and the food has not changed. Once Ken has made the decision to choose the smaller one, however, that object is treated as belonging to his side and can be referred to as \"kocchi.\"",
+    "notes-ja": "大きさの違う二つの食べ物がAとケンちゃんの前にある。Aは、小さい方では足りず、すぐおなかが減るだろうと考え、ケンちゃんが大きい方を選ぶと思っている。しかし、ケンちゃんは小さい方を選ぶ。Aはそれを意外に感じて「そっちでいいの？」と聞く。ここで「でいい」は「それで十分なのか、それで構わないのか」という確認。一方、ケンちゃんは小さい方で構わないというだけではなく、小さい方を選びたいので「こっちがいいの」と答える。ここで「がいい」は「それを選びたい」という選好を表す。また、Aはケンちゃんが選んだものを「そっち」と言うが、ケンちゃんは同じものを「こっち」と言う。二つの食べ物とA、ケンちゃんとの物理的な距離が同じでも、ケンちゃんはすでに小さい方を選んでいる。「選んだ」という意思決定によって、その対象がケンちゃん自身の側に寄り、「こっち」で指せるようになる。"
   },
   {
     "date": "2026.12.12",
