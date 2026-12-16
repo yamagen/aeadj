@@ -88,7 +88,7 @@ def adjusted:
   );
 
 def example:
-  (. ["example-ja"] | rubyhtml) as $ja |
+  (. ["example-ja"] | gsub("\\*"; "") | rubyhtml) as $ja |
   (. ["example-en"] | htmlesc) as $en |
   section_if("example"; "Example";
     (if ($ja | length) > 0 then "<p class=\"ja\">" + $ja + "</p>\n" else "" end) +

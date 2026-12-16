@@ -1,29 +1,42 @@
-:toc: macro :toc-title: Table of Contents
+# aeadj: An Expression a Day: Japanese
 
-# aeadj: An expression a day: Japanese
+🗓️ Last change: 2026/12/16
 
-🗓️ Last change: 2026/06/21-17:37:50.
+**Milestone: 1,000 expressions — v1.2.0**
 
-- [`aead.json`](./aead.json)
-
-A bilingual dictionary of Japanese expressions based on the project _An Expression a Day: Japanese_
+A bilingual dictionary of Japanese expressions based on the project *An Expression a Day: Japanese (AEAD)*.
 
 > Expressions that arise in the moment, one each day—recorded with immediacy and insight.
 
-- [Render](https://aead-search.onrender.com/): A string searchable digital dictionary of Japanese expressions.
+## 🌐 Available Resources
+
+- [JSON Data](./aead.json)
+- [AEAD Reference Books](./build/index.html) — ten 100-entry booklets in HTML and PDF
+- [AEAD Search](https://aead-search.onrender.com/) — a searchable digital dictionary
+- [AEAD Widget](https://yamagen.github.io/aead-widget/) — daily and random expressions with audio playback
+- [AEAD Widget Repository](https://github.com/yamagen/aead-widget)
+- [Zenodo](https://zenodo.org/records/22760403) — archived release (v1.1.0)
+- [Generation and Release Procedure](./README-generate.md)
 
 ---
 
 ## Keywords
 
-Japanese language education, Japanese expressions, immediate expressions, immediate grammar, immediate language use, spoken Japanese, Japanese conversation, contrastive explanation, language learning, bilingual dictionary, digital dictionary, AEAD, Process Grammar Model,
+Japanese language education, Japanese expressions, immediate expressions, immediate grammar, immediate language use, spoken Japanese, Japanese conversation, contrastive explanation, language learning, bilingual dictionary, digital dictionary, AEAD, Process Grammar Model
 
 ---
 
 ## 📘 Overview
 
-**aeadj** is a digital dictionary of Japanese expressions, one recorded each day.  
-Each entry includes immediate and adjusted forms, along with bilingual translations, usage examples, and interpretive notes.
+**AEAD (An Expression a Day)** is a bilingual digital dictionary of immediate Japanese expressions, one recorded each day.
+
+On December 16, 2026, the collection reached the milestone of 1,000 entries.
+
+Each entry documents an expression in context, with bilingual translations, usage examples, linguistic notes, and, where applicable, adjusted forms and alternative expressions.
+
+The project focuses on language as it is used in the moment, including spontaneous reactions, context-dependent interpretations, ellipsis, and interpersonal adjustment.
+
+The collection is available as structured JSON data, searchable web resources, and ten open-access reference booklets in HTML and PDF formats. The PDF booklets can also be used offline.
 
 ---
 
@@ -38,77 +51,122 @@ Each entry includes immediate and adjusted forms, along with bilingual translati
 
 ## 📐 Format
 
-All expressions are stored in a single file: [`aead.json`](./aead.json).  
-Each entry is a JSON object representing one Japanese expression, annotated with bilingual metadata, usage, grammar, and optional cultural notes.
+All expressions are stored in a single file: [`aead.json`](./aead.json).
 
-| Key                      | Description                                                                 |
-| ------------------------ | --------------------------------------------------------------------------- |
-| `date`                   | Date of entry (e.g., `"2025.04.17"`)                                        |
-| `day`                    | Day of the week (e.g., `"Thu"`)                                             |
-| `number`                 | Serial number of the entry                                                  |
-| `index`                  | Unique index label (for referencing)                                        |
-| `title`                  | Title of the expression                                                     |
-| `expression-ja`          | Expression in Japanese (with optional ruby annotation)                      |
-| `roman-ja`               | Romanized Japanese reading                                                  |
-| `expression-en`          | English translation of the expression                                       |
-| `img-sub`                | Image file name (e.g., `"kigakiteru01.png"`)                                |
-| `example-ja`             | Example sentence in Japanese                                                |
-| `example-en`             | Example sentence in English                                                 |
-| `notes-ja`               | Linguistic notes in Japanese (meaning, usage, grammar, immediacy, etc.)     |
-| `notes-en`               | Linguistic notes in English                                                 |
-| `column-ja`              | Cultural or anecdotal note in Japanese (optional)                           |
-| `column-en`              | Cultural or anecdotal note in English (optional)                            |
-| `adjusted-expression-ja` | Adjusted (non-immediate or polite) form in Japanese                         |
-| `adjusted-expression-en` | Adjusted (non-immediate or polite) form in English                          |
-| `tags-ja`                | Tags in Japanese                                                            |
-| `tags-en`                | Tags in English (e.g., `"immediate grammar"`, `"ellipsis"`, `"evaluation"`) |
-| `intent-ja`              | Communicative intention in Japanese                                         |
-| `intent-en`              | Communicative intention in English (e.g., `"gratitude"`, `"request"`)       |
+Each entry is a JSON object representing one Japanese expression, annotated with bilingual metadata, usage examples, linguistic notes, and optional cultural notes. Field availability may vary across entries.
+
+| Key | Description |
+| --- | --- |
+| `date` | Date of entry (e.g., `"2025.04.17"`) |
+| `date-history` | History of entry dates (optional) |
+| `day` | Day of the week (e.g., `"Thu"`) |
+| `number` | Serial number of the entry |
+| `index` | Index label for referencing |
+| `title` | English title of the expression |
+| `expression-ja` | Japanese expression with optional ruby annotation |
+| `roman-ja` | Romanized Japanese reading |
+| `expression-en` | English translation of the expression |
+| `variants-ja` | Alternative expressions in Japanese (optional) |
+| `variants-en` | English translations of alternative expressions (optional) |
+| `img-sub` | Image file name (optional) |
+| `example-ja` | Example sentence or dialogue in Japanese |
+| `example-roman` | Romanized example sentence or dialogue (optional) |
+| `example-en` | English translation of the example |
+| `example-mp3` | Audio file for the example dialogue (optional) |
+| `distractors` | Alternative choices for quiz generation (optional) |
+| `notes-ja` | Linguistic notes in Japanese |
+| `notes-en` | Linguistic notes in English |
+| `column-ja` | Cultural or anecdotal note in Japanese (optional) |
+| `column-en` | Cultural or anecdotal note in English (optional) |
+| `adjusted-expression-ja` | Adjusted form in Japanese |
+| `adjusted-expression-en` | Adjusted form in English |
+| `tags-ja` | Tags in Japanese |
+| `tags-en` | Tags in English |
+| `intent-ja` | Communicative intention in Japanese |
+| `intent-en` | Communicative intention in English |
 
 ### 🧩 Notes vs Column
 
-- **notes** are for linguistic or grammatical insights (meaning, pragmatics, immediate grammar)
-- **column** offers cultural background, anecdotes, or emotional context
+- **notes** provide linguistic or grammatical insights, including meaning, pragmatics, and immediate grammar.
+- **column** offers cultural background, anecdotes, or emotional context.
+
+### Ruby Annotation and Quiz Markers
+
+Ruby annotations use the notation `(漢字:かな)`.
+
+Asterisks may be used to mark target expressions in examples for quiz generation. These markers are removed when generating the reference booklets, while the source JSON retains them.
+
+The fields `example-roman`, `example-mp3`, and `distractors` support the planned development of interactive learning activities and are being introduced progressively.
 
 ## 📌 Example
 
+The following is a partial illustration based on entry No. 1000.
+
 ```json
-  {
-    "date": "2024.12.03",
-    "day": "Tue",
-    "number": 240,
-    "index": "oniisan",
-    "title": "Oniisan",
-    "expression-ja": "お(兄:にい)さん",
-    "roman-ja": "Oniisan",
-    "English": "Big brother",
-    "img-sub": "oniisan01.png",
-    "example-ja": "お(兄:にい)さん、(手伝:てつだ)ってくれる？",
-    "example-en": "Big brother, can you help me?",
-    "notes-en": "\"Oniisan\" means \"big brother\" in Japanese. It is used to refer to an older brother or a young man who is older than the speaker even if he is not a brother. It is better not to use it for someone you don't know, you are regarded as a vulgar person. Of course, \"oneesan\" is the same.",
-    "notes-ja": "\"お兄さん\"は、日本語で「お兄さん」という意味です。年上の兄弟や、兄弟でなくても年上の男性を指すときに使われます。あまり親しくない間や見ず知らずの人に対して、使うとあなたが下品な人として見做されるので、知らない人には使わない方がよい。もちろん、「お姉さん」も同様です。"
-  },
+{
+  "number": 1000,
+  "expression-ja": "まだまだこれから",
+  "expression-en": "We're just getting started",
+  "example-ja": "A「とうとう1000ですね」 B「いやいや、*まだまだこれから」",
+  "example-roman": "A: Toutou sen desu ne. B: Iya iya, mada mada kore kara"
+}
 ```
 
-> Note: Earlier entries may use "roman" instead of "roman-ja". These will be unified in future revisions.
+> Note: Earlier entries may use legacy field names, such as `roman` instead of `roman-ja`. Field names will be unified in future revisions.
+
+---
+
+## 📚 Reference Books
+
+The 1,000-entry collection is organized into ten booklets.
+
+| Volume | Entries | HTML | PDF |
+| ---: | --- | --- | --- |
+| 1 | 001–100 | [HTML](./build/AEAD-001-100.html) | [PDF](./build/AEAD-001-100.pdf) |
+| 2 | 101–200 | [HTML](./build/AEAD-101-200.html) | [PDF](./build/AEAD-101-200.pdf) |
+| 3 | 201–300 | [HTML](./build/AEAD-201-300.html) | [PDF](./build/AEAD-201-300.pdf) |
+| 4 | 301–400 | [HTML](./build/AEAD-301-400.html) | [PDF](./build/AEAD-301-400.pdf) |
+| 5 | 401–500 | [HTML](./build/AEAD-401-500.html) | [PDF](./build/AEAD-401-500.pdf) |
+| 6 | 501–600 | [HTML](./build/AEAD-501-600.html) | [PDF](./build/AEAD-501-600.pdf) |
+| 7 | 601–700 | [HTML](./build/AEAD-601-700.html) | [PDF](./build/AEAD-601-700.pdf) |
+| 8 | 701–800 | [HTML](./build/AEAD-701-800.html) | [PDF](./build/AEAD-701-800.pdf) |
+| 9 | 801–900 | [HTML](./build/AEAD-801-900.html) | [PDF](./build/AEAD-801-900.pdf) |
+| 10 | 901–1000 | [HTML](./build/AEAD-901-1000.html) | [PDF](./build/AEAD-901-1000.pdf) |
+
+The booklets are generated from `aead.json` using jq, HTML, and Vivliostyle. See the [generation procedure](./README-generate.md) for details.
+
+---
+
+## 📦 Release History
+
+| Version | Date | Entries |
+| --- | --- | ---: |
+| v1.1.0 | 2026-09-15 | 900 |
+| v1.2.0 | 2026-12-16 | 1,000 |
+
+Version 1.2.0 marks the 1,000-entry milestone. The corresponding Zenodo release is being prepared.
 
 ---
 
 ## ⚖️ License
 
 - This repository is licensed under the MIT License.
-- The expressions (`aead.json`) are published under CC-BY-SA 4.0.
-  - https://creativecommons.org/licenses/by-sa/4.0/
+- The expressions (`aead.json`) are published under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 ---
 
 ## 🔮 Future Plans
 
-- Expansion to 500+ expressions
-- Export to LaTeX/Markdown formats
-- Publication as an open-access digital book
-- Web-based search and display
-- DOI-based versioning on Zenodo
+- Continued collection of immediate Japanese expressions beyond the 1,000-entry milestone
+- Expansion of audio resources and example dialogues
+- Interactive learning activities and quizzes
+- Integration with the d4e learning environment
+- Development of **AEAD: A CUB for Teachers** (*A Classroom Use Book for Teachers*)
+- Development of **AEAD: A CUB for Students** (*A Classroom Use Book for Students*)
+- Development of classroom activities and oral assessment resources
+- Continued research on immediate language use and the Process Grammar Model (PGM)
+
+The A CUB project aims to extend AEAD from a reference resource into classroom practice. Teacher and student materials will be generated from shared structured data, with PDF editions available for offline use.
 
 ---
 
