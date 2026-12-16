@@ -73,7 +73,7 @@ A Structured Collection of Immediate Expressions in Japanese
 <div class="meta">
   <p><strong>Author:</strong> Hilofumi Yamamoto, Institute of Science Tokyo</p>
   <p><strong>Version:</strong> v1.2.0</p>
-  <p><strong>DOI:</strong> <a href="https://doi.org/10.5281/zenodo.20782438">10.5281/zenodo.20782438</a></p>
+  <p><strong>DOI:</strong> <a href="https://doi.org/10.5281/zenodo.20782437">10.5281/zenodo.20782437</a></p>
   <p><strong>License:</strong> Creative Commons Attribution 4.0 International (CC BY 4.0)</p>
 </div>
 
@@ -133,7 +133,7 @@ cat >> "$out" <<'HTML'
     Yamamoto, H. (2026).
     <em>An Expression A Day (AEAD): A Structured Collection of Immediate Expressions in Japanese</em>
     (v1.2.0). Zenodo.
-    <a href="https://doi.org/10.5281/zenodo.20782438">https://doi.org/10.5281/zenodo.20782438</a>
+    <a href="https://doi.org/10.5281/zenodo.25285308">https://doi.org/10.5281/zenodo.25285308</a>
   </p>
 
   <p>
