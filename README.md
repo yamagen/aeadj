@@ -15,7 +15,7 @@ A bilingual dictionary of Japanese expressions based on the project *An Expressi
 - [AEAD Search](https://aead-search.onrender.com/) — a searchable digital dictionary
 - [AEAD Widget](https://yamagen.github.io/aead-widget/) — daily and random expressions with audio playback
 - [AEAD Widget Repository](https://github.com/yamagen/aead-widget)
-- [Zenodo](https://zenodo.org/records/22760403) — archived release (v1.1.0)
+- [Zenodo](https://doi.org/10.5281/zenodo.20782437) — archived releases (latest: v1.2.0)
 - [Generation and Release Procedure](./README-generate.md)
 
 ---
@@ -139,19 +139,33 @@ The booklets are generated from `aead.json` using jq, HTML, and Vivliostyle. See
 
 ## 📦 Release History
 
-| Version | Date | Entries |
-| --- | --- | ---: |
-| v1.1.0 | 2026-09-15 | 900 |
-| v1.2.0 | 2026-12-16 | 1,000 |
+| Version | Date | Entries | DOI |
+| --- | --- | ---: | --- |
+| v1.0.0 | 2026-06-21 | 800 | [DOI](https://doi.org/10.5281/zenodo.20782438) |
+| v1.1.0 | 2026-09-15 | 900 | [DOI](https://doi.org/10.5281/zenodo.22760403) |
+| v1.2.0 | 2026-12-16 | 1,000 | [DOI](https://doi.org/10.5281/zenodo.25285308) |
 
-Version 1.2.0 marks the 1,000-entry milestone. The corresponding Zenodo release is being prepared.
+Version 1.2.0 marks the 1,000-entry milestone and was published on Zenodo on December 16, 2026.
+
+**Concept DOI (all versions):** https://doi.org/10.5281/zenodo.20782437
+
+### Recommended Citation
+
+Yamamoto, H. (2026). *An Expression A Day (AEAD): A Structured Collection of Immediate Expressions in Japanese* (Version 1.2.0). Zenodo. https://doi.org/10.5281/zenodo.25285308
 
 ---
 
 ## ⚖️ License
 
-- This repository is licensed under the MIT License.
-- The expressions (`aead.json`) are published under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- Repository software: MIT License.
+- Expression data (`aead.json`): [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- HTML and PDF booklets: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) for editions released under the revised licensing policy.
+
+The expression data and newly licensed booklets may be shared, adapted, translated, and redistributed, including for commercial purposes, provided that appropriate attribution is given and adapted materials are distributed under the same or a compatible license.
+
+Previously released materials remain available under their original licenses.
+
+Copyright © 2026 Hilofumi Yamamoto.
 
 ---
 
