@@ -1,5 +1,32 @@
 [
   {
+    "date": "2027.01.06",
+    "date-history": [20270106],
+    "day": "Wed",
+    "number": 1001,
+    "index": "sottoshitoko",
+    "title": "Let's Leave Them Be",
+    "expression-ja": "そっとしとこ",
+    "roman-ja": "sotto shitoko",
+    "expression-en": "Let's leave them be",
+    "variants-ja": ["そっとしておこう", "そっとしておいて", "そっとしてあげよう", "そっとしといたほうがいい"],
+    "variants-en": ["Let's leave them alone", "Just leave them be", "Let's give them some space", "We'd better leave them alone"],
+    "intent-ja": ["意図的な不介入", "相手への配慮", "現状の維持"],
+    "intent-en": ["intentional non-intervention", "consideration for others", "maintaining the current situation"],
+    "tags-ja": ["即時文法", "口語", "縮約", "状況判断", "不介入", "配慮"],
+    "tags-en": ["immediate grammar", "colloquial", "contraction", "situational judgment", "non-intervention", "consideration"],
+    "adjusted-expression-ja": "このまま、そっとしておきましょう",
+    "adjusted-expression-en": "Let's leave them undisturbed",
+    "example-ja": "A「ぐっすり(寝:ね)てるよ」 B「そうね、*そっとしとこ*」",
+    "example-roman": "A: Gussuri neteru yo. B: Sou ne, *sotto shitoko*",
+    "example-en": "A: They're fast asleep. B: Yeah, let's leave them be",
+    "example-mp3": "mp3/1001c.mp3",
+    "img-sub": "sottoshitoko01.png",
+    "distractors": ["そっとしといた", "そっとしといて"],
+    "notes-ja": "「そっとしとこ」は「そっとしておこう」の口語的な縮約形です。目の前の状況や相手から得た情報をもとに、あえて何もしないことを選択する表現です。例文のBは、Aから得た情報を受けて、寝ている人に働きかけないという判断をしています。何もしないことと、何もしないことを選ぶこととは異なります。この表現は、後者の意思を表しています。寝ている人だけでなく、悲しんでいる人や一人で考え事をしている人に対しても使えます。また、聞き手がいなくても、状況を見て自分自身の行動を決めるときに使えます",
+    "notes-en": "\"Sotto shitoko\" is a colloquial contraction of \"sotto shite okou\". It expresses a deliberate decision not to intervene, based on an immediate situation or information received from another person. In the example, B responds to A's information by deciding not to disturb the sleeping person. Doing nothing and choosing to do nothing are not the same. This expression conveys the latter. It can also be used when someone is grieving or thinking alone. It does not require a listener and may be uttered when the speaker decides how to act in response to an observed situation"
+  },
+  {
     "date": "2027.01.05",
     "date-history": [20270105],
     "day": "Tue",
@@ -477,10 +504,12 @@
     "adjusted-expression-ja": "あ、(忘:わす)れ(物:もの)をしました",
     "adjusted-expression-en": "Oh, I've forgotten something.",
     "img-sub": "ikenai01.png",
-    "example-ja": "A「じゃ、(行:い)こうか」 B「あっ、いけない！ (財布:さいふ)、(忘:わす)れた」 A「(取:と)ってくれば？」",
-    "example-en": "A: Shall we go? B: Oh, shoot! I forgot my wallet. A: Why don't you go get it?",
+    "example-ja": "A「じゃ、(行:い)こうか」 B「あっ、*いけない*！ (財布:さいふ)、(忘:わす)れた」",
+    "example-roman": "A: Ja, ikou ka. B: A, *ikenai*! Saifu, wasureta.",
+    "example-en": "A: Shall we go? B: Oh, shoot! I forgot my wallet.",
+    "distractors": ["しまった", "まずい"],
     "notes-en": "\"A, ikenai!\" is an immediate expression of realization when the speaker suddenly becomes aware of something that requires attention. It is not necessarily directed at another person and can occur even when the speaker is alone. Although learners often encounter \"ikenai\" in expressions of prohibition, its function here is quite different. The speaker is expressing a change in their own awareness rather than reporting a problem to someone. Adding \"desu\" would make the utterance sound more like a report than a spontaneous reaction. The expression itself can also interrupt an ongoing action before the speaker explains what has happened.",
-    "notes-ja": "「あっ、いけない！」は、何かに気づいた瞬間に発せられる表現です。日本語学習者は「いけない」を禁止の表現として学ぶことが多いのですが、ここでは誰かに禁止や注意を伝えているわけではありません。発話者自身の認識に生じた変化をそのまま表出しています。そのため、聞き手がいなくても成立します。「です」をつけると、認識の即時的な表出ではなく、誰かに報告しているような響きになります。また、何に気づいたのかを説明する前に、この表現だけで進行中の行動を中断することもできます。"
+    "notes-ja": "「あっ、いけない！」は、何かに気づいた瞬間に発せられる表現です。日本語学習者は「いけない」を禁止の表現として学ぶことが多いのですが、ここでは誰かに禁止や注意を伝えているわけではありません。発話者自身の認識に生じた変化をそのまま表出しています。そのため、聞き手がいなくても成立します。「です」をつけると、認識の即時的な表出ではなく、誰かに報告しているような響きになります。また、何に気づいたのかを説明する前に、この表現だけで進行中の行動を中断することもできます。もちろん、この文脈では「しまった」「まずい」などの表現も使えますよ。"
   },
   {
     "date": "2026.12.16",
