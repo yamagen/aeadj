@@ -535,8 +535,12 @@
     "adjusted-expression-ja": "ずいぶん(盛:も)り(上:あ)がっていますね",
     "adjusted-expression-en": "Things seem to be quite lively here",
     "img-sub": "moriagatte01.png",
-    "example-ja": "A「やったぁー」 B「え、なになに、(盛:も)り(上:あ)がってますね」",
+    "example-ja": "A「やったぁー」 B「え、なになに、*(盛:も)り(上:あ)がって*ますね」",
+    "example-roman": "A: Yattaa. B: E, nani nani, *moriagatte* masu ne",
     "example-en": "A: Hooray! B: Huh, what's going on? Things are really lively, aren't they?",
+    "example-mp3": "mp3/0988c.mp3",
+    "kana-ja": "もりあがって",
+    "distractors": ["(落:お)ち(着:つ)いて", "(静:しず)まり(返:かえ)って"],
     "notes-en": "\"Moriagattemasu ne\" is an immediate reaction to the liveliness of a situation. The speaker does not necessarily need to understand what people are talking about. Laughter, the volume of voices, the frequency of utterances, and gestures can all contribute to the perception of a lively atmosphere. The speaker may also be an observer rather than a participant. Here, \"moriagaru\" describes a rise in collective excitement rather than a physical rise, and \"te iru\" expresses the resulting or ongoing state.",
     "notes-ja": "「(盛:も)り(上:あ)がってますね」は、その場の活気を感じ取ったときに発せられる表現です。必ずしも話の内容を理解している必要はありません。笑い声や声の大きさ、発話の頻度、身振りなどから、その場の雰囲気を感じ取ることもできます。また、自分自身がその活動に参加していなくても使えます。ここでの「盛り上がる」は物理的な上昇ではなく、人々の気分や関心の高まりを表し、「ている」はその結果として生じた状態や継続中の状態を表しています。"
   },
