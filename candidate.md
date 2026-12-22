@@ -10,7 +10,6 @@ AEAD is a project that introduces one Japanese expression every day. By learning
 
 - はたから、見れば、わかるんですけど。 - "From the outside, you can see it."; a common expression to indicate that something is obvious or clear when viewed from an external perspective, often used to describe situations where someone is unaware of their own behavior or circumstances.
 - 何でしょうね、ちょっと、違うような。 - "I wonder, it's a bit different."; a common expression to indicate that something seems different or not quite right, often used when comparing or evaluating something.
-- 駄目押し - "A final push"; a common expression to indicate that someone is making a final effort or taking an additional step to ensure success or completion of something.
 - 言うだけ。何もしない、何もできない。 - "Just saying. Doing nothing, unable to do anything."; a common expression to indicate that someone is only talking about something without taking any action or being able to accomplish anything.
 - 無理難題。 - "An impossible demand."; a common expression to indicate that someone is making a request or demand that is unreasonable or impossible to fulfill.
 - 無理言ってるって、わかってるんですけど。 - "I know I'm asking for the impossible, but..."; a common expression to indicate that someone is aware that they are making a difficult or unreasonable request, often used to soften the impact of the request.
