@@ -8,10 +8,10 @@ AEAD is a project that introduces one Japanese expression every day. By learning
 
 ## List of Expressions
 
+- そうですねぇ、えっと、 - "Well, let's see..."; a common expression used to indicate hesitation or uncertainty when trying to recall or think of something.
 - はたから、見れば、わかるんですけど。 - "From the outside, you can see it."; a common expression to indicate that something is obvious or clear when viewed from an external perspective, often used to describe situations where someone is unaware of their own behavior or circumstances.
 - 何でしょうね、ちょっと、違うような。 - "I wonder, it's a bit different."; a common expression to indicate that something seems different or not quite right, often used when comparing or evaluating something.
 - 言うだけ。何もしない、何もできない。 - "Just saying. Doing nothing, unable to do anything."; a common expression to indicate that someone is only talking about something without taking any action or being able to accomplish anything.
-- 無理言ってるって、わかってるんですけど。 - "I know I'm asking for the impossible, but..."; a common expression to indicate that someone is aware that they are making a difficult or unreasonable request, often used to soften the impact of the request.
 - 動き、おっそ。 - "The movement is slow."; a common expression to indicate that something is moving slowly or taking a long time, often used to describe physical movement or progress in a task.
 - そう言ってる段階で、... - "At the stage of saying that, ..."; a common expression to indicate that something is being said or expressed at a certain point in time, often used to provide context or introduce a topic.
 - はい、それでは。 - "Yes, then."; a common expression used to transition to the next topic or action, often used in meetings or discussions to indicate agreement or readiness to proceed.
