@@ -8,6 +8,7 @@ AEAD is a project that introduces one Japanese expression every day. By learning
 
 ## List of Expressions
 
+- 今の人数じゃ、回らないんですよ。 - "With the current number of people, we can't manage."; a common expression to indicate that the current number of people is insufficient to handle a task or situation.
 - そうですねぇ、えっと、 - "Well, let's see..."; a common expression used to indicate hesitation or uncertainty when trying to recall or think of something.
 - はたから、見れば、わかるんですけど。 - "From the outside, you can see it."; a common expression to indicate that something is obvious or clear when viewed from an external perspective, often used to describe situations where someone is unaware of their own behavior or circumstances.
 - 何でしょうね、ちょっと、違うような。 - "I wonder, it's a bit different."; a common expression to indicate that something seems different or not quite right, often used when comparing or evaluating something.
