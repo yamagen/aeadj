@@ -8,6 +8,10 @@ AEAD is a project that introduces one Japanese expression every day. By learning
 
 ## List of Expressions
 
+- 形になってますねぇ。- "It's taking shape."; a common expression to indicate that something is developing or becoming more organized.
+- 形になってきた。 - "It's starting to take shape."; a common expression to indicate that something is beginning to develop or become more organized.
+- 気が回らない。 - "I can't keep track of everything."; a common expression to indicate that someone is unable to manage or pay attention to all the details or aspects of a situation.
+- 気がきくね。 - "You're thoughtful."; a common expression to compliment someone for being considerate or attentive to the needs of others.
 - 今の人数じゃ、回らないんですよ。 - "With the current number of people, we can't manage."; a common expression to indicate that the current number of people is insufficient to handle a task or situation.
 - そうですねぇ、えっと、 - "Well, let's see..."; a common expression used to indicate hesitation or uncertainty when trying to recall or think of something.
 - はたから、見れば、わかるんですけど。 - "From the outside, you can see it."; a common expression to indicate that something is obvious or clear when viewed from an external perspective, often used to describe situations where someone is unaware of their own behavior or circumstances.
