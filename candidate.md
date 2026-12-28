@@ -8,7 +8,7 @@ AEAD is a project that introduces one Japanese expression every day. By learning
 
 ## List of Expressions
 
-- やりたい放題 - "Do whatever you want"; a common expression to indicate that someone is acting without restraint or consideration for others.
+- やりたい放題 - "Do whatever you want"; a common expression to indicate that someone is acting without restraint or consideration for others.: DWYW
 - 後回しにする - "To put off until later"; a common expression to indicate that something is being postponed or delayed.
 - 形になってますねぇ。- "It's taking shape."; a common expression to indicate that something is developing or becoming more organized.
 - 形になってきた。 - "It's starting to take shape."; a common expression to indicate that something is beginning to develop or become more organized.
