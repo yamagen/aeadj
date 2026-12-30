@@ -8,6 +8,12 @@ AEAD is a project that introduces one Japanese expression every day. By learning
 
 ## List of Expressions
 
+- 見てないと、いろいろやってくれる。 - "If you don't watch, they'll do all sorts of things."; a common expression to indicate that someone will take advantage of a situation if not monitored, often used in the context of children or pets.
+- つきあいきれない - "Can't keep up with the socializing"; a common expression to indicate that someone is unable to maintain social relationships or obligations, often due to being overwhelmed or exhausted by social interactions.
+- ゴルフ場、作りまくって、 - "Building golf courses everywhere"; a common expression to indicate that golf courses are being built excessively or without consideration for the environment or other factors.
+- おさきまっくら、 - "It's pitch dark ahead"; a common expression to indicate that the future is uncertain or unclear, often used to describe a situation where one cannot see what lies ahead.
+- 要注意ですよ - "Be careful"; a common expression to indicate that someone should be cautious or pay attention to something.
+- 好き勝手に - "As one pleases"; a common expression to indicate that someone is acting according to their own desires or preferences without regard for others.
 - やりたい放題 - "Do whatever you want"; a common expression to indicate that someone is acting without restraint or consideration for others.: DWYW
 - 形になってますねぇ。- "It's taking shape."; a common expression to indicate that something is developing or becoming more organized.
 - 形になってきた。 - "It's starting to take shape."; a common expression to indicate that something is beginning to develop or become more organized.
